@@ -1,0 +1,869 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Pastelería MIDAYN, pequeños detalles que crean grandes momentos.">
+
+    <title>MIDAYN | Pastelería</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Estilos personalizados CSS3 -->
+    <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fffeff;
+            color: #59465d;
+            line-height: 1.7;
+        }
+
+        /* ENCABEZADO */
+
+        header {
+            background-color: #eadcf5;
+            text-align: center;
+            padding: 45px 15px;
+        }
+
+        header h1 {
+            color: #000000;
+            font-size: 48px;
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+
+        header p {
+            color: #8d718f;
+            font-size: 18px;
+        }
+
+        /* MENÚ DE NAVEGACIÓN */
+
+        .navbar {
+            background-color: #b895ca;
+        }
+
+        .navbar-brand {
+            letter-spacing: 2px;
+            font-size: 23px;
+        }
+
+        .nav-link {
+            color: white !important;
+            font-weight: 600;
+            margin: 0 8px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #ffe5f0 !important;
+        }
+
+        /* SECCIONES GENERALES */
+
+        section {
+            background-color: white;
+            padding: 35px;
+            margin: 30px 0;
+            border-radius: 18px;
+            box-shadow: 0 3px 12px #ead9e8;
+        }
+
+        h2 {
+            color: #a16caf;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            color: #9463a5;
+        }
+
+        /* INICIO */
+
+        #inicio {
+            background: linear-gradient(135deg, #f5eafa, #fff0f5);
+            text-align: center;
+            padding: 65px 25px;
+        }
+
+        #inicio h2 {
+            font-size: 36px;
+        }
+
+        #inicio p {
+            max-width: 750px;
+            margin: 15px auto;
+        }
+
+        .btn-midayn {
+            background-color: #a77bbb;
+            color: white;
+            border: none;
+            padding: 11px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-midayn:hover {
+            background-color: #805b91;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* IMÁGENES */
+
+        .imagen {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        /* PRODUCTOS */
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px #ead9e8;
+            transition: 0.3s;
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-img-top {
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .card-title {
+            color: #9463a5;
+            font-weight: bold;
+        }
+
+        .card-body {
+            text-align: center;
+        }
+
+        /* PROMOCIÓN */
+
+        aside {
+            background-color: #f8e7f0;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 18px;
+            text-align: center;
+        }
+
+        /* VIDEO */
+
+        .video {
+            width: 100%;
+            max-width: 700px;
+            aspect-ratio: 16 / 9;
+            display: block;
+            margin: 25px auto;
+            border-radius: 15px;
+        }
+
+        /* FORMULARIO */
+
+        .form-control {
+            border: 1px solid #d9c0e5;
+            border-radius: 10px;
+            padding: 12px;
+        }
+
+        .form-control:focus {
+            border-color: #a77bbb;
+            box-shadow: 0 0 0 0.2rem rgba(167, 123, 187, 0.2);
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: #805b91;
+        }
+
+        /* CONTACTO */
+
+        .contacto a {
+            color: #9463a5;
+            text-decoration: none;
+        }
+
+        .contacto a:hover {
+            color: #c17eaa;
+            text-decoration: underline;
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            background-color: #b895ca;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        /* DISEÑO RESPONSIVO */
+
+        @media (max-width: 768px) {
+
+            header {
+                padding: 30px 10px;
+            }
+
+            header h1 {
+                font-size: 35px;
+            }
+
+            #inicio {
+                padding: 40px 15px;
+            }
+
+            #inicio h2 {
+                font-size: 27px;
+            }
+
+            section {
+                padding: 22px;
+            }
+
+            .imagen {
+                height: 230px;
+            }
+
+            .card-img-top {
+                height: 190px;
+            }
+
+        }
+
+        @media (max-width: 576px) {
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            header p {
+                font-size: 15px;
+            }
+
+            section {
+                margin: 18px 0;
+                padding: 18px;
+            }
+
+            h2 {
+                font-size: 23px;
+            }
+
+            .navbar-brand {
+                font-size: 20px;
+            }
+
+            footer {
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+        <h1>MIDAYN</h1>
+        <p>Pequeños detalles que crean grandes momentos ♡</p>
+    </header>
+
+
+    <!-- MENÚ DE NAVEGACIÓN RESPONSIVO -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#inicio">
+                MID​AYN ♡
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menú">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#nosotros">Quiénes Somos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos">Productos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="container">
+
+
+        <!-- SECCIÓN INICIO -->
+
+        <section id="inicio">
+
+            <h2>Bienvenidos a MID​AYN</h2>
+
+            <article>
+
+                <p>
+                    En MID​AYN creemos que los momentos especiales
+                    merecen un toque dulce. Somos una pastelería
+                    dedicada a preparar deliciosos postres,
+                    pasteles y bocaditos con dedicación, creatividad
+                    y mucho cariño.
+                </p>
+
+                <p>
+                    Descubre nuestros productos y disfruta de
+                    pequeños detalles llenos de sabor.
+                </p>
+
+            </article>
+
+            <div class="mt-4">
+
+                <a href="#productos" class="btn btn-midayn m-2">
+                    Ver nuestros productos
+                </a>
+
+                <a href="#contacto" class="btn btn-outline-secondary rounded-pill m-2">
+                    Contáctanos
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECCIÓN QUIÉNES SOMOS -->
+
+        <section id="nosotros">
+
+            <h2 class="text-center">¿Quiénes Somos?</h2>
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+
+                    <article>
+
+                        <p>
+                            MID​AYN es un emprendimiento de pastelería
+                            que nace con la idea de compartir dulzura
+                            y crear experiencias especiales a través
+                            de la repostería.
+                        </p>
+
+                        <p>
+                            Nuestro propósito es ofrecer productos
+                            deliciosos, elaborados con dedicación,
+                            creatividad y atención a cada detalle.
+                            Nos especializamos en la preparación de
+                            brownies, cupcakes, mini pasteles, tortas
+                            y bocaditos para diferentes ocasiones.
+                        </p>
+
+                        <p>
+                            Buscamos que cada cliente encuentre en
+                            nuestros productos una opción especial
+                            para celebrar cumpleaños, reuniones
+                            familiares, aniversarios y otros momentos
+                            importantes.
+                        </p>
+
+                        <p>
+                            Nos caracterizamos por presentar diseños
+                            delicados, combinaciones agradables y una
+                            atención amable. En MID​AYN consideramos
+                            que un pequeño postre puede convertirse
+                            en un recuerdo inolvidable.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <img
+                        class="imagen img-fluid"
+                        src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900"
+                        alt="Pastel decorado de repostería">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECCIÓN PRODUCTOS -->
+
+        <section id="productos">
+
+            <h2 class="text-center">Nuestros Productos</h2>
+
+            <p class="text-center mb-4">
+                Elaboramos diferentes opciones dulces para compartir
+                y disfrutar de momentos especiales.
+            </p>
+
+            <div class="row g-4">
+
+                <!-- PRODUCTO 1 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <article class="card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700"
+                            class="card-img-top img-fluid"
+                            alt="Brownies de chocolate">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">Brownies</h3>
+
+                            <p class="card-text">
+                                Deliciosos brownies de chocolate
+                                ideales para disfrutar en cualquier ocasión.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- PRODUCTO 2 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <article class="card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=700"
+                            class="card-img-top img-fluid"
+                            alt="Cupcakes decorados">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">Cupcakes</h3>
+
+                            <p class="card-text">
+                                Pequeños pasteles con decoraciones
+                                delicadas y sabores deliciosos.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- PRODUCTO 3 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <article class="card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+                            class="card-img-top img-fluid"
+                            alt="Mini pastel decorado">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">Mini pasteles</h3>
+
+                            <p class="card-text">
+                                Pasteles personalizados para compartir
+                                pequeños momentos especiales.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- PRODUCTO 4 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <article class="card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=700"
+                            class="card-img-top img-fluid"
+                            alt="Torta de cumpleaños">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">Tortas</h3>
+
+                            <p class="card-text">
+                                Tortas para cumpleaños y celebraciones
+                                con diseños especiales.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- PRODUCTO 5 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <article class="card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=700"
+                            class="card-img-top img-fluid"
+                            alt="Galletas artesanales">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">Galletas</h3>
+
+                            <p class="card-text">
+                                Galletas artesanales preparadas
+                                con dedicación y creatividad.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- PRODUCTO 6 -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <article class="card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700"
+                            class="card-img-top img-fluid"
+                            alt="Bocaditos dulces">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">Bocaditos dulces</h3>
+
+                            <p class="card-text">
+                                Opciones dulces para reuniones,
+                                eventos y celebraciones familiares.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACIÓN COMPLEMENTARIA -->
+
+        <aside>
+
+            <h2>¡Una dulce promoción!</h2>
+
+            <p>
+                En MID​AYN nos encanta acompañar tus momentos
+                especiales. Consulta nuestras opciones de
+                productos personalizados y promociones para
+                celebraciones.
+            </p>
+
+            <p><strong>Horario de atención:</strong></p>
+
+            <p>Lunes a sábado: 09:00 a 18:00.</p>
+
+            <a href="#contacto" class="btn btn-midayn mt-2">
+                Solicitar información
+            </a>
+
+        </aside>
+
+
+        <!-- SECCIÓN DE VIDEO -->
+
+        <section>
+
+            <h2 class="text-center">El mundo de la repostería</h2>
+
+            <p class="text-center">
+                Conoce un poco más sobre la preparación y
+                decoración de deliciosos pasteles.
+            </p>
+
+            <iframe
+                class="video"
+                src="https://www.youtube.com/embed/3b8j1v9Y4uQ"
+                title="Video sobre repostería"
+                allowfullscreen>
+            </iframe>
+
+        </section>
+
+
+        <!-- SECCIÓN CONTACTO -->
+
+        <section id="contacto" class="contacto">
+
+            <h2 class="text-center">Contáctanos</h2>
+
+            <p class="text-center mb-4">
+                ¿Tienes una ocasión especial?
+                Escríbenos y conoce nuestras opciones de repostería.
+            </p>
+
+            <div class="row g-4">
+
+                <!-- INFORMACIÓN DE CONTACTO -->
+
+                <div class="col-md-5">
+
+                    <article>
+
+                        <h3 class="h4 mb-3">Información de contacto</h3>
+
+                        <p>
+                            <strong>Emprendimiento:</strong> MID​AYN
+                        </p>
+
+                        <p>
+                            <strong>Correo electrónico:</strong><br>
+                            <a href="mailto:contacto@midayn.com">
+                                contacto@midayn.com
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>Teléfono:</strong><br>
+                            <a href="tel:+593999999999">
+                                +593 99 999 9999
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>Dirección:</strong><br>
+                            Atención en Ecuador.
+                        </p>
+
+                        <p>
+                            <strong>Instagram:</strong><br>
+                            <a href="https://www.instagram.com/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Visítanos en Instagram
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>Facebook:</strong><br>
+                            <a href="https://www.facebook.com/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Visítanos en Facebook
+                            </a>
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <!-- FORMULARIO DE CONTACTO -->
+
+                <div class="col-md-7">
+
+                    <article>
+
+                        <h3 class="h4 mb-3">Envíanos un mensaje</h3>
+
+                        <form>
+
+                            <div class="mb-3">
+
+                                <label for="nombre" class="form-label">
+                                    Nombre completo
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="nombre"
+                                    name="nombre"
+                                    placeholder="Escribe tu nombre"
+                                    required>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label for="correo" class="form-label">
+                                    Correo electrónico
+                                </label>
+
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    id="correo"
+                                    name="correo"
+                                    placeholder="ejemplo@correo.com"
+                                    required>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label for="asunto" class="form-label">
+                                    Asunto
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="asunto"
+                                    name="asunto"
+                                    placeholder="Escribe el asunto"
+                                    required>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label for="mensaje" class="form-label">
+                                    Mensaje
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="mensaje"
+                                    name="mensaje"
+                                    rows="5"
+                                    placeholder="Escribe tu mensaje aquí..."
+                                    required></textarea>
+
+                            </div>
+
+
+                            <button type="submit" class="btn btn-midayn">
+                                Enviar mensaje
+                            </button>
+
+                        </form>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <p><strong>© 2026 MID​AYN - Pastelería</strong></p>
+
+        <p>Pequeños detalles que crean grandes momentos ♡</p>
+
+        <p>Estudiante: Dayana Marín Quinto</p>
+
+        <p>Asignatura: Desarrollo de Aplicaciones Web</p>
+
+        <p>Proyecto Integrador U1 - Semana 4</p>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
